@@ -1,5 +1,5 @@
 # Nay Ye Naing
-Design Engineer · BIM Developer · Singapore
+Design Engineer .Software Engineer .Research & Development
 
 
 
