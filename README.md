@@ -1,5 +1,4 @@
-# Nay Ye Naing
-Design Engineer .Software Engineer .Research & Development
+# Design Engineer .Software Engineer .Research & Development
 
 
 
